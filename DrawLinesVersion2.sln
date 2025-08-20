@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DrawLinesVersion2", "DrawLinesVersion2\DrawLinesVersion2.csproj", "{06FD79C0-2726-4652-BDED-7D861B99904A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06FD79C0-2726-4652-BDED-7D861B99904A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06FD79C0-2726-4652-BDED-7D861B99904A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06FD79C0-2726-4652-BDED-7D861B99904A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06FD79C0-2726-4652-BDED-7D861B99904A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3244714B-BA34-4B99-8065-8095014D46D7}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\27812\\Desktop\\Software Development\\DrawLinesVersion2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06FD79C0-2726-4652-BDED-7D861B99904A}|DrawLinesVersion2\\DrawLinesVersion2.csproj|C:\\Users\\27812\\Desktop\\Software Development\\DrawLinesVersion2\\drawlinesversion2\\cfrmdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{06FD79C0-2726-4652-BDED-7D861B99904A}|DrawLinesVersion2\\DrawLinesVersion2.csproj|solutionrelative:drawlinesversion2\\cfrmdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FD79C0-2726-4652-BDED-7D861B99904A}|DrawLinesVersion2\\DrawLinesVersion2.csproj|c:\\users\\27812\\desktop\\software development\\drawlinesversion2\\drawlinesversion2\\cfrmdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FD79C0-2726-4652-BDED-7D861B99904A}|DrawLinesVersion2\\DrawLinesVersion2.csproj|solutionrelative:drawlinesversion2\\cfrmdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CfrmDraw.cs",
+              "DocumentMoniker": "C:\\Users\\27812\\Desktop\\Software Development\\DrawLinesVersion2\\DrawLinesVersion2\\CfrmDraw.cs",
+              "RelativeDocumentMoniker": "DrawLinesVersion2\\CfrmDraw.cs",
+              "ToolTip": "C:\\Users\\27812\\Desktop\\Software Development\\DrawLinesVersion2\\DrawLinesVersion2\\CfrmDraw.cs",
+              "RelativeToolTip": "DrawLinesVersion2\\CfrmDraw.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAwwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:17:20.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CfrmDraw.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\27812\\Desktop\\Software Development\\DrawLinesVersion2\\DrawLinesVersion2\\CfrmDraw.cs",
+              "RelativeDocumentMoniker": "DrawLinesVersion2\\CfrmDraw.cs",
+              "ToolTip": "C:\\Users\\27812\\Desktop\\Software Development\\DrawLinesVersion2\\DrawLinesVersion2\\CfrmDraw.cs [Design]",
+              "RelativeToolTip": "DrawLinesVersion2\\CfrmDraw.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:04:34.895Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 30,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
